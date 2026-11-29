@@ -36,8 +36,8 @@ Source code uploaded to GitHub.
 Final functionality testing and deployment verification pending.
 
 ## Developed By
-Name: Nidhi Jain
-Roll Number: 2505401010
+Name: Janvi Upadhyay
+Roll Number: 2505401013
 University: Geeta University
 
 ## Conclusion
