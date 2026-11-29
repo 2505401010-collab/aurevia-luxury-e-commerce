@@ -42,3 +42,18 @@ University: Geeta University
 
 ## Conclusion
 AUREVIA demonstrates the practical application of modern web development technologies in building a luxury e-commerce platform.
+## How to Run the Project
+
+1. Clone or download the GitHub repository.
+2. Install Node.js and configure MongoDB Atlas.
+3. Open the backend folder.
+4. Run `npm install`.
+5. Create a `.env` file with the MongoDB connection URI, JWT secret and required environment variables.
+6. Run `npm start` to start the backend.
+7. Open the frontend folder in a separate terminal.
+8. Run `npm install` followed by `npm run dev`.
+9. Open http://localhost:5173 in your browser.
+
+## Live Website
+
+https://aurevia-luxury-e-commerce.vercel.app/
